@@ -1,0 +1,85 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:ir_mobile_app/component_library/colors/app_colors.dart';
+import 'package:ir_mobile_app/component_library/utils/extensions/num.dart';
+import 'package:ir_mobile_app/view/calendar/views/widgets/appointment_card_widget.dart';
+
+class MyAppointmentsWidget extends StatefulWidget {
+  const MyAppointmentsWidget({super.key});
+
+  @override
+  State<MyAppointmentsWidget> createState() => _MyAppointmentsWidgetState();
+}
+
+class _MyAppointmentsWidgetState extends State<MyAppointmentsWidget> {
+  final _options = [
+    'Upcoming',
+    'Finished',
+    'Cancelled',
+  ];
+
+  String _selectedOption = 'Upcoming';
+  @override
+  Widget build(BuildContext context) {
+    return Expanded(
+      child: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 16.w),
+        child: Column(
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: List.generate(
+                _options.length,
+                (index) {
+                  return InkWell(
+                    borderRadius: BorderRadius.circular(100.r),
+                    onTap: () {
+                      setState(() {
+                        _selectedOption = _options[index];
+                      });
+                    },
+                    child: Container(
+                      height: 35.h,
+                      width: 110.w,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(100.r),
+                        color: _selectedOption == _options[index]
+                            ? AppColors.textLightBlackColor1
+                            : AppColors.textLightBlackColor.withOpacity(0.1),
+                      ),
+                      child: Text(
+                        _options[index],
+                        style: TextStyle(
+                          color: _selectedOption == _options[index]
+                              ? AppColors.white
+                              : AppColors.textLightBlackColor.withOpacity(0.3),
+                          fontWeight: FontWeight.w400,
+                          fontSize: 14.sp,
+                        ),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+            24.hb,
+            Expanded(
+              child: SingleChildScrollView(
+                physics: const BouncingScrollPhysics(),
+                child: Column(
+                  children: List.generate(
+                    10,
+                    (index) {
+                      return  AppointmentCardWidget(_selectedOption);
+                    },
+                  ),
+                ),
+              ),
+            )
+          ],
+        ),
+      ),
+    );
+  }
+}

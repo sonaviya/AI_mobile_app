@@ -1,0 +1,104 @@
+name: ir_mobile_app
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_screenutil: ^5.9.3
+  flutter_riverpod: ^2.5.1
+  flutter_svg:
+  cached_network_image:
+  shared_preferences:
+  google_fonts:
+  dotted_decoration: ^2.0.0
+  intl:
+  intl_phone_number_input: ^0.7.4
+  country_code_picker: ^3.0.0
+  firebase_core: ^3.9.0
+  carousel_slider: ^5.0.0
+  draggable_home: ^1.0.5
+  flutter_animate: ^4.5.0
+  smooth_page_indicator: ^1.2.0+3
+  shimmer: ^3.0.0
+  url_launcher: ^6.3.0
+  custom_rating_bar: ^3.0.0
+  easy_date_timeline:
+  dotted_border: ^2.0.0
+  dio: ^5.7.0
+  get: ^4.6.6
+  geolocator: ^9.0.2
+  http: ^0.13.4
+  flutter_html:
+  flutter_staggered_grid_view: ^0.7.0
+  google_maps_flutter: ^2.2.6
+  permission_handler: ^11.3.1
+  percent_indicator: ^4.2.2
+  webview_flutter:
+  geocoding:
+  fluttertoast:
+  location:
+  device_preview:
+  google_places_flutter:
+  video_player: ^2.9.3
+  file_picker: ^9.0.2
+  image_picker:
+  table_calendar:
+
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+   - assets/onboarding/
+   - assets/logo/
+   - assets/home_screen/
+   - assets/quebec_information/
+   - assets/quebec_information/legal_key_to_nav/
+   - assets/employment_and_diploma/
+   - assets/quebec_city_guide/
+   - assets/health_and_social_service/
+   - assets/networking/
+   - assets/activities/
+   - assets/support/
+   - assets/calendar/
+   - assets/learning_french_language_test/
+   - assets/map_style.json
+
+  fonts:
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/PlusJakartaSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/PlusJakartaSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/PlusJakartaSans-Light.ttf
+          weight: 300
+        - asset: assets/fonts/PlusJakartaSans-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/PlusJakartaSans-ExtraBold.ttf
+          weight: 800
+
+
+

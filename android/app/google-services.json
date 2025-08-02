@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441267675910",
+    "project_id": "ir-mobile-app-2192024",
+    "storage_bucket": "ir-mobile-app-2192024.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441267675910:android:08401788e9f3e6592cb487",
+        "android_client_info": {
+          "package_name": "com.ir_mobile.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXovjXVSPuTkg71z1ZN0bKH6BkADZ7hws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
